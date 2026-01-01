@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>TopUp Free Fire Haiti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+  <h1>Top-up Free Fire</h1>
+
+  <input type="text" id="playerId" placeholder="ID Joueur" required>
+
+  <select id="pack" required>
+    <option value="">Choisir un pack</option>
+    <option>110 💎 — 160 GDES</option>
+    <option>220 💎 — 330 GDES</option>
+    <option>341 💎 — 490 GDES</option>
+    <option>572 💎 — 800 GDES</option>
+    <option>641 💎 — 950 GDES</option>
+  </select>
+
+  <button onclick="commander()">Commander via WhatsApp</button>
+
+  <p class="note">
+    Paiement : MonCash / NatCash
+  </p>
+</div>
+
+<script>
+function commander() {
+  let id = document.getElementById("playerId").value;
+  let pack = document.getElementById("pack").value;
+
+  if (id === "" || pack === "") {
+    alert("Remplis ID joueur et pack");
+    return;
+  }
+
+  let message = 
+    "Bonjour, je veux un top-up Free Fire.%0A" +
+    "ID Joueur : " + id + "%0A" +
+    "Pack : " + pack + "%0A" +
+    "Paiement : MonCash";
+
+  let phone = "50934932357";
+  let url = "https://wa.me/" + phone + "?text=" + message;
+
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
+<div class="logo">
+  <span class="g">Game</span><span class="t">TopUp</span> <span class="n">509</span>
+</div>
+.logo {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 30px;
+}
+
+.logo .g {
+  color: #38bdf8;
+}
+
+.logo .t {
+  color: white;
+}
+
+.logo .n {
+  color: #22c55e;
+  font-size: 20px;
+}
